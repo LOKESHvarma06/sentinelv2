@@ -1,0 +1,6 @@
+
+{
+  "name": "SENTINEL Public Safety Suite",
+  "description": "Local heuristic engine for detecting semantic camouflage and dog-whistles in socio-political content.",
+  "requestFramePermissions": []
+}
